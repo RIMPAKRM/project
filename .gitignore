@@ -1,0 +1,66 @@
+# Node
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / build
+dist/
+build/
+out/
+.vite/
+.cache/
+
+# Coverage
+coverage/
+coverage-final.json
+lcov.info
+clover.xml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Uploads / user files
+/uploads/
+/back/uploads/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.nyc_output/
+.parcel-cache/
+.turbopack/
+*.log.*
+
+# Frontend (Vite)
+front/client/node_modules/
+front/client/dist/
+
+# Back-end specific
+back/node_modules/
+
+# Temporary
+temp/
+tmp/
+
+# Lock files (uncomment if you want to ignore lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
